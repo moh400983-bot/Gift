@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102A25">
+  <meta name="description" content="A little Christmas gift from BigAbdulWeb3.">
+  <title>Claim Your Christmas Gift</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <a class="brand" href="#">✦ BIGABDULWEB3</a>
+      <span>CHRISTMAS 2026</span>
+    </header>
+
+    <section class="hero">
+      <span class="eyebrow">A LITTLE GIFT FOR YOU</span>
+      <h1>Your moment.<br><span>Your message.</span></h1>
+      <p>A little Christmas kindness, with your name on it. A reminder that your story is still unfolding.</p>
+      <div class="gift-icon">🎁</div>
+    </section>
+
+    <section class="input-panel">
+      <form id="giftForm">
+        <label for="name">What should we call you?</label>
+        <input id="name" maxlength="32" placeholder="Enter your name or username" required>
+        <p id="error" class="error"></p>
+        <button type="submit" class="primary">Unwrap My Gift <span>✦</span></button>
+      </form>
+      <small>Your gift will be remembered in this browser.</small>
+    </section>
+
+    <section id="result" class="result hidden">
+      <div id="giftCard" class="gift-card">
+        <div class="card-label">A CHRISTMAS GIFT FOR YOU</div>
+        <h2 id="cardName"></h2>
+        <p id="message"></p>
+        <div class="card-footer">WITH CARE · @BIGABDULWEB3</div>
+      </div>
+
+      <div class="actions">
+        <button id="download" class="secondary">Download Gift Card ↓</button>
+        <button id="share" class="share">Share on X ↗</button>
+      </div>
+      <small>Attach your downloaded gift card when sharing on X.</small>
+    </section>
+
+    <footer>
+      Made with care by
+      <a href="https://x.com/BigAbdulWeb3" target="_blank">@BigAbdulWeb3</a>
+      <p>A little kindness for 2027. ❤️</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
