@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --bg: #102A25;
+  --panel: #17372F;
+  --text: #F8F3E8;
+  --gold: #E9B96E;
+  --muted: #B7C6BC;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  width: min(700px, 92%);
+  margin: auto;
+  padding: 28px 0 40px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+
+.brand {
+  color: var(--gold);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.hero {
+  text-align: center;
+  padding: 65px 10px 35px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+h1 {
+  font: 600 clamp(42px, 9vw, 68px)/1.08 'Playfair Display', serif;
+  margin: 20px 0;
+}
+
+h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  max-width: 450px;
+  margin: auto;
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.gift-icon {
+  font-size: 65px;
+  margin-top: 30px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% { transform: translateY(-9px); }
+}
+
+.input-panel {
+  max-width: 530px;
+  margin: auto;
+  background: var(--panel);
+  border: 1px solid #345449;
+  border-radius: 20px;
+  padding: 25px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid #49645A;
+  background: #102A25;
+  color: white;
+  font: inherit;
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--gold);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 15px;
+  font: 700 13px 'DM Sans', sans-serif;
+  transition: .2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+.primary {
+  width: 100%;
+  margin-top: 10px;
+  background: var(--gold);
+  color: #102A25;
+}
+
+.primary span {
+  margin-left: 8px;
+}
+
+.input-panel small,
+.result > small {
+  display: block;
+  text-align: center;
+  margin-top: 13px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.error {
+  color: #ffb1a8;
+  font-size: 12px;
+  min-height: 15px;
+}
+
+.result {
+  max-width: 530px;
+  margin: 25px auto 0;
+  animation: reveal .6s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.gift-card {
+  background: var(--panel);
+  border: 1px solid var(--gold);
+  border-radius: 20px;
+  padding: 38px 25px;
+  text-align: center;
+  position: relative;
+  overflow-wrap: anywhere;
+}
+
+.card-label {
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.gift-card h2 {
+  font: 600 34px 'Playfair Display', serif;
+  margin: 25px 0;
+}
+
+.gift-card p {
+  white-space: pre-line;
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--text);
+}
+
+.card-footer {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 30px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 13px;
+}
+
+.actions button {
+  flex: 1;
+}
+
+.secondary {
+  background: #25483D;
+  color: white;
+}
+
+.share {
+  background: var(--gold);
+  color: #102A25;
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 45px;
+}
+
+footer a {
+  color: var(--gold);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+@media(max-width: 480px) {
+  .hero { padding-top: 48px; }
+  .actions { flex-direction: column; }
+  .gift-card { padding: 30px 20px; }
+}
